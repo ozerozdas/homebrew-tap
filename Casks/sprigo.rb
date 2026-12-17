@@ -1,9 +1,9 @@
 cask "sprigo" do
   arch arm: "aarch64", intel: "x64"
 
-  version "1.20.0"
-  sha256 arm:   "3916df722ec9bad05eb26ba4924171c00a4d15b7773ba80c584b2760a0702850",
-         intel: "dd461a0e35876b5ed5f16fb1e7952c75b1474017645108339e007aa16212aa50"
+  version "1.20.1"
+  sha256 arm:   "3a2f9170e4129a0cd44a16dc58883a74b3014b8a9ebf9263f8b10851bbac7d64",
+         intel: "4165cf662b7316c52eb531cfe7c8c384208c4f977c784050072aaeae2fbb8fb4"
 
   url "https://github.com/ozerozdas/sprigo/releases/download/v#{version}/Sprigo_#{version}_#{arch}.dmg"
   name "Sprigo"
